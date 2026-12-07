@@ -15,10 +15,10 @@ I try what's new in .NET against the realities of payment systems, measure it, a
 **Recent writing** (in Turkish) at [huseyinbozdemir.com](https://huseyinbozdemir.com)
 
 <!-- BLOG:START -->
+- [Chrome P-256 kararı: siten etkilenir mi?](https://huseyinbozdemir.com/blog/chrome-p-256-sertifika)
 - [Kartımdan neden 1 dolar çekildi?](https://huseyinbozdemir.com/blog/kartimdan-1-dolar-cekildi)
 - [Hangfire job'ları IIS'te neden durur?](https://huseyinbozdemir.com/blog/hangfire-iis-duruyor)
 - [Claude Saga 6 gerçek mi? Claude 6 ne zaman?](https://huseyinbozdemir.com/blog/claude-saga-6)
-- [EFT'de alıcı adı yanlışsa para gider mi?](https://huseyinbozdemir.com/blog/eft-alici-adi-yanlis)
 <!-- BLOG:END -->
 
 **Stack:** C# · .NET · EF Core · PostgreSQL · SQL Server · Redis · RabbitMQ · Hangfire · Elasticsearch · Docker
