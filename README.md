@@ -15,10 +15,10 @@ I try what's new in .NET against the realities of payment systems, measure it, a
 **Recent writing** (in Turkish) at [huseyinbozdemir.com](https://huseyinbozdemir.com)
 
 <!-- BLOG:START -->
+- [Runtime async nedir? .NET 11'de async/await](https://huseyinbozdemir.com/blog/runtime-async-dotnet-11)
 - [Yapay zekâ kullanmak bir beceri mi?](https://huseyinbozdemir.com/blog/ai-kullanma-becerisi)
 - [NemesIIS nedir? IIS ve ASP.NET açığı](https://huseyinbozdemir.com/blog/nemesiis-iis-aspnet-acigi)
 - [Yapay zekâ şifrelemeyi kırdı mı? P-256 ve RSA](https://huseyinbozdemir.com/blog/yapay-zeka-sifreleme-zayiflik)
-- [Chrome P-256 kararı: siten etkilenir mi?](https://huseyinbozdemir.com/blog/chrome-p-256-sertifika)
 <!-- BLOG:END -->
 
 **Stack:** C# · .NET · EF Core · PostgreSQL · SQL Server · Redis · RabbitMQ · Hangfire · Elasticsearch · Docker
