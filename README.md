@@ -15,10 +15,10 @@ I try what's new in .NET against the realities of payment systems, measure it, a
 **Recent writing** (in Turkish) at [huseyinbozdemir.com](https://huseyinbozdemir.com)
 
 <!-- BLOG:START -->
+- [Kodlama ajanının belleği neden zarar verir?](https://huseyinbozdemir.com/blog/ajan-bellegi-zarar)
 - [Claude Opus 5.6 ve Sonnet 5.6 nedir?](https://huseyinbozdemir.com/blog/claude-opus-sonnet-5-6)
 - [Durable execution nedir? Yarıda kalan iş akışı ve Temporal .NET](https://huseyinbozdemir.com/blog/durable-execution-nedir)
 - [Entelektüel borç nedir? Teknik borçtan farkı](https://huseyinbozdemir.com/blog/entelektuel-borc)
-- [Runtime async nedir? .NET 11'de async/await](https://huseyinbozdemir.com/blog/runtime-async-dotnet-11)
 <!-- BLOG:END -->
 
 **Stack:** C# · .NET · EF Core · PostgreSQL · SQL Server · Redis · RabbitMQ · Hangfire · Elasticsearch · Docker
