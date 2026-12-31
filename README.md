@@ -15,10 +15,10 @@ I try what's new in .NET against the realities of payment systems, measure it, a
 **Recent writing** (in Turkish) at [huseyinbozdemir.com](https://huseyinbozdemir.com)
 
 <!-- BLOG:START -->
+- [IDecisionClient nedir? .NET'te karar modeli](https://huseyinbozdemir.com/blog/idecisionclient-nedir)
 - [Rattle nedir? Anthropic'in programlama dili](https://huseyinbozdemir.com/blog/rattle-nedir)
 - [Kodlama ajanının belleği neden zarar verir?](https://huseyinbozdemir.com/blog/ajan-bellegi-zarar)
 - [Claude Opus 5.6 ve Sonnet 5.6 nedir?](https://huseyinbozdemir.com/blog/claude-opus-sonnet-5-6)
-- [Durable execution nedir? Yarıda kalan iş akışı ve Temporal .NET](https://huseyinbozdemir.com/blog/durable-execution-nedir)
 <!-- BLOG:END -->
 
 **Stack:** C# · .NET · EF Core · PostgreSQL · SQL Server · Redis · RabbitMQ · Hangfire · Elasticsearch · Docker
